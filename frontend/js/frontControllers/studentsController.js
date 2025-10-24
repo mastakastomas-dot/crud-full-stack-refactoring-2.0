@@ -110,7 +110,7 @@ async function loadStudents()
 {
     try 
     {
-        const resPerPage = parseInt(document.getElementById('resultsPerPage').value, 10) || limit;
+        const resPerPage = parseInt(document.getElementById('resultsPerPage').value,10) || limit;
         const data = await studentsAPI.fetchPaginated(currentPage, resPerPage);
         console.log(data);
         renderStudentTable(data.students);
